@@ -22,3 +22,5 @@ from line as l , points as p
 ```
 
 ## # terza step: esplodi segmenti
+
+![processing_esplodi](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%203.jpg)
