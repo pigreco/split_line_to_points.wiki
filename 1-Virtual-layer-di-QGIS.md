@@ -30,3 +30,7 @@ questa fase è propedeutico per la successiva altrimenti lo 'split' non avverrà
 ## # quarto step: processing - divide linea
 
 ![processsing split lines with lines](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%204.jpg)
+
+![risultato finale](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%205.jpg)
+
+##risultato finale!!!
