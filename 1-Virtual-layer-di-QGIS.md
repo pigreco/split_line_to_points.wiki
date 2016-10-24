@@ -12,3 +12,6 @@ utilizzando i virtual layer di QGIS
 select p.id, ClosestPoint (l.geometry, p.geometry)
 from line as l , points as p
 ```
+
+## # secondo step:
+![segmenti](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%202.jpg)
