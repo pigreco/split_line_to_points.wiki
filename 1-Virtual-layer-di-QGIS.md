@@ -20,3 +20,5 @@ from line as l , points as p
 select p.id, make_line( make_point( x(ClosestPoint (l.geometry, p.geometry)),y(ClosestPoint (l.geometry, p.geometry))+100), make_point( x(ClosestPoint (l.geometry, p.geometry)),y(ClosestPoint (l.geometry, p.geometry))-100))
 from line as l , points as p
 ```
+
+## # terza step: esplodi segmenti
