@@ -7,3 +7,8 @@ utilizzando i virtual layer di QGIS
 ## # primo step:
 
 ![vl_closestpoint](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%201.jpg)
+
+```sql
+select p.id, ClosestPoint (l.geometry, p.geometry)
+from line as l , points as p
+```
