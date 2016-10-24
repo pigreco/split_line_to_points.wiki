@@ -15,3 +15,8 @@ from line as l , points as p
 
 ## # secondo step:
 ![segmenti](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%202.jpg)
+
+``` sql
+select p.id, make_line( make_point( x(ClosestPoint (l.geometry, p.geometry)),y(ClosestPoint (l.geometry, p.geometry))+100), make_point( x(ClosestPoint (l.geometry, p.geometry)),y(ClosestPoint (l.geometry, p.geometry))-100))
+from line as l , points as p
+```
