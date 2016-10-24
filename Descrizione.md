@@ -5,3 +5,5 @@ Ho uno shapefile lineare e uno shapefile puntuale (o un file CSV contenente le c
 immagine:
 
 ![](https://pigrecoinfinito.files.wordpress.com/2016/10/immagine-2.jpg)
+
+in Code è presente un da spatialite con una polilinea e un vettore di punti!!!
