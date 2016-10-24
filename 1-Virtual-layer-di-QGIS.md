@@ -3,3 +3,7 @@
 utilizzando i virtual layer di QGIS
 
 **ragionamento**: i punti non hanno dimensione e quindi non è semplice spezzare una linea secondo dei punti (anche se si trovassero perfettamente sopra la linea), occorre necessariamente un'altra linea o segmento; partendo da questo ragionamento determinerò i punti sulla linea in corrispondenza dei punti di partenza (utilizzando la funzione ClosestPoint) e successivamente genererò un piccolo segmento centrato nel punto appena generato. Fatto ciò, abbiamo la polilinea iniziale e dei piccoli segmenti con cui effettuere lo split.
+
+## # primo step:
+
+![vl_closestpoint](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%201.jpg)
