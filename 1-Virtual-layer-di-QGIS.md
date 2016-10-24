@@ -21,12 +21,12 @@ select p.id, make_line( make_point( x(ClosestPoint (l.geometry, p.geometry)),y(C
 from line as l , points as p
 ```
 
-## # terzo step: esplodi segmenti
+## # terzo step: processing - esplodi segmenti
 
 ![processing_esplodi](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%203.jpg)
 
-questa fase è propedeuti per la successiva altrimenti lo 'split' non avverrà correttamente.
+questa fase è propedeutico per la successiva altrimenti lo 'split' non avverrà correttamente.
 
-## # quarto step: esplodi segmenti
+## # quarto step: processing - esplodi segmenti
 
 ![processsing split lines with lines](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%204.jpg)
