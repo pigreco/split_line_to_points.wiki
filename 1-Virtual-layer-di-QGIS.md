@@ -27,6 +27,6 @@ from line as l , points as p
 
 questa fase è propedeutico per la successiva altrimenti lo 'split' non avverrà correttamente.
 
-## # quarto step: processing - esplodi segmenti
+## # quarto step: processing - divide linea
 
 ![processsing split lines with lines](https://github.com/pigreco/split_line_to_points/blob/master/Immagine%204.jpg)
