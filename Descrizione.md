@@ -6,4 +6,4 @@ immagine:
 
 ![](https://pigrecoinfinito.files.wordpress.com/2016/10/immagine-2.jpg)
 
-in [code](https://github.com/pigreco/split_line_to_points) è presente un da spatialite con una polilinea e un vettore di punti!!!
+in [code](https://github.com/pigreco/split_line_to_points) è presente un db spatialite con una polilinea e un vettore di punti!!!
