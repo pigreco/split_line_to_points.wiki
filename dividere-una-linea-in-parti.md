@@ -1,0 +1,1 @@
+Come dividere una linea in parti
